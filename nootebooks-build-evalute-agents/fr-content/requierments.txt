@@ -1,0 +1,11 @@
+fastapi
+pydantic
+typing
+datetime
+uvicorn
+threading
+logging
+--pre
+agent-framework
+requests
+python-dotenv
